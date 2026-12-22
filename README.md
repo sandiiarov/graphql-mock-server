@@ -121,3 +121,7 @@ You need to use https://github.com/dotansimha/graphql-code-generator with plugin
 ![](https://github.com/sandiiarov/graphql-mock-server/blob/master/assets/Screen%20Shot%202019-02-17%20at%206.16.22%20PM.png)
 ![](https://github.com/sandiiarov/graphql-mock-server/blob/master/assets/Screen%20Shot%202019-02-17%20at%206.16.56%20PM.png)
 ![](https://github.com/sandiiarov/graphql-mock-server/blob/master/assets/Screen%20Shot%202019-02-17%20at%206.17.48%20PM.png)
+
+---
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
